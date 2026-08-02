@@ -1,4 +1,4 @@
-function fibonacci(n: number): number {
+function factorial(n: number): number {
     if(n<0) {
         console.log("Invalid input")
         return -1}
@@ -10,5 +10,5 @@ function fibonacci(n: number): number {
         return a
 
     }
-    console.log(fibonacci(5))
-    console.log(fibonacci(2))
+    console.log(factorial(5))
+    console.log(factorial(2))
